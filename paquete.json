@@ -1,6 +1,6 @@
 {
- "version": "22/12/2026 07:32",
- "notas": "¡Bienvenidos al launcher de Ema Jiku!",
+ "version": "22/12/2026 09:50",
+ "notas": "Novedades: intro 0.17.0, habilidades 0.9.0, npcs 0.1.2 y botas 0.2.1.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -281,10 +281,10 @@
    "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/yyJushgo/bettermounthud-1.2.4.jar"
   },
   {
-   "ruta": "mods/botas-0.1.0.jar",
-   "sha1": "8c1c0ec52f519f6042efb519eb28b7db5ba98959",
-   "tamano": 58332,
-   "url": "archivos/mods/botas-0.1.0.jar"
+   "ruta": "mods/botas-0.2.1.jar",
+   "sha1": "9497a141b269b8ccc6df6818c7cbbbeb2a708585",
+   "tamano": 58479,
+   "url": "archivos/mods/botas-0.2.1.jar"
   },
   {
    "ruta": "mods/camara-rpg-0.2.0.jar",
@@ -413,10 +413,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.6.0.jar",
-   "sha1": "fc08109eb044694ed7b84b75106e788cb9032cff",
-   "tamano": 322060,
-   "url": "archivos/mods/habilidades-0.6.0.jar"
+   "ruta": "mods/habilidades-0.9.0.jar",
+   "sha1": "a178de0670084ddd32c1e4ba3b581d66101b2324",
+   "tamano": 422890,
+   "url": "archivos/mods/habilidades-0.9.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-4.jar",
@@ -431,10 +431,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.16.0.jar",
-   "sha1": "c9817a0951cbd42c64aa334084d3a43f7b81b853",
-   "tamano": 3626429,
-   "url": "archivos/mods/intro-0.16.0.jar"
+   "ruta": "mods/intro-0.17.0.jar",
+   "sha1": "c30c6e3b16f704985673d1fa556e5d40e21b170c",
+   "tamano": 3634013,
+   "url": "archivos/mods/intro-0.17.0.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
@@ -515,10 +515,10 @@
    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/D8K0KJXM/NoChatReports-FABRIC-1.21.1-v2.9.1.jar"
   },
   {
-   "ruta": "mods/npcs-0.1.1.jar",
-   "sha1": "4de105c9833cd24dee2f5c93941e96efa85bd739",
-   "tamano": 224432,
-   "url": "archivos/mods/npcs-0.1.1.jar"
+   "ruta": "mods/npcs-0.1.2.jar",
+   "sha1": "79bacf114f3deb8748251de6f1e3391165a2d9b6",
+   "tamano": 246330,
+   "url": "archivos/mods/npcs-0.1.2.jar"
   },
   {
    "ruta": "mods/nuit-fabric-1.0.0+mc1.21.1.jar",
