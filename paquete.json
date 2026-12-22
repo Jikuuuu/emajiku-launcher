@@ -1,11 +1,11 @@
 {
- "version": "22/12/2026 07:30",
+ "version": "22/12/2026 07:32",
  "notas": "¡Bienvenidos al launcher de Ema Jiku!",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
-  "version": "",
-  "sha1": "af850188e3c92e1651890a6f1fcba72e41be705b",
+  "version": "1.0.0",
+  "sha1": "ca2faa84707087c4f51e5bddf2eab7823fc446be",
   "tamano": 98816,
   "url": "EmaJiku.exe"
  },
