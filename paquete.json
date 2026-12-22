@@ -1,6 +1,6 @@
 {
- "version": "22/12/2026 09:50",
- "notas": "Novedades: intro 0.17.0, habilidades 0.9.0, npcs 0.1.2 y botas 0.2.1.",
+ "version": "22/12/2026 13:20",
+ "notas": "¡Mods actualizados!",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -413,10 +413,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.9.0.jar",
-   "sha1": "a178de0670084ddd32c1e4ba3b581d66101b2324",
-   "tamano": 422890,
-   "url": "archivos/mods/habilidades-0.9.0.jar"
+   "ruta": "mods/habilidades-0.9.1.jar",
+   "sha1": "1284de0d35971bb3958ad479e30eeccb4c6fdaea",
+   "tamano": 424748,
+   "url": "archivos/mods/habilidades-0.9.1.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-4.jar",
@@ -431,10 +431,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.17.0.jar",
-   "sha1": "c30c6e3b16f704985673d1fa556e5d40e21b170c",
-   "tamano": 3634013,
-   "url": "archivos/mods/intro-0.17.0.jar"
+   "ruta": "mods/intro-0.20.0.jar",
+   "sha1": "e8ed2ca453e479e14898dd3dbc0040ad5704e5ca",
+   "tamano": 5202457,
+   "url": "archivos/mods/intro-0.20.0.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
