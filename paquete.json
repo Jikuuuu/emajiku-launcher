@@ -1,5 +1,5 @@
 {
- "version": "22/12/2026 13:20",
+ "version": "22/12/2026 13:50",
  "notas": "¡Mods actualizados!",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
@@ -431,10 +431,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.20.0.jar",
-   "sha1": "e8ed2ca453e479e14898dd3dbc0040ad5704e5ca",
-   "tamano": 5202457,
-   "url": "archivos/mods/intro-0.20.0.jar"
+   "ruta": "mods/intro-0.20.1.jar",
+   "sha1": "0747cbbcdd63c526079cb7675713abf019b8934e",
+   "tamano": 5198106,
+   "url": "archivos/mods/intro-0.20.1.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
