@@ -1,0 +1,638 @@
+{
+ "version": "22/12/2026 07:30",
+ "notas": "¡Bienvenidos al launcher de Ema Jiku!",
+ "minecraft": "1.21.1",
+ "fabric": "0.20.1",
+ "launcher": {
+  "version": "",
+  "sha1": "af850188e3c92e1651890a6f1fcba72e41be705b",
+  "tamano": 98816,
+  "url": "EmaJiku.exe"
+ },
+ "archivos": [
+  {
+   "ruta": "config/fabric_loader_dependencies.json",
+   "sha1": "c2e530099bb24b5a4db7172e209420a0e3b30e39",
+   "tamano": 173,
+   "url": "archivos/config/fabric_loader_dependencies.json"
+  },
+  {
+   "ruta": "config/isxander-main-menu-credits.json",
+   "sha1": "529238bf242132490b9f4f5c54e65c3f8fcfcfcb",
+   "tamano": 281,
+   "url": "archivos/config/isxander-main-menu-credits.json"
+  },
+  {
+   "ruta": "config/yosbr/config/capes.json5",
+   "sha1": "0d558d48d82eb075962677d6ac2f82b22df58d1f",
+   "tamano": 209,
+   "url": "archivos/config/yosbr/config/capes.json5"
+  },
+  {
+   "ruta": "config/yosbr/config/citresewn.json",
+   "sha1": "39c9ef73ac33e40c3ca15cd7abc0bf1275be32e8",
+   "tamano": 22,
+   "url": "archivos/config/yosbr/config/citresewn.json"
+  },
+  {
+   "ruta": "config/yosbr/config/controlify.json",
+   "sha1": "0662cd0133bcd29f7471483387e2da15bccdc1ba",
+   "tamano": 77,
+   "url": "archivos/config/yosbr/config/controlify.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/config.toml",
+   "sha1": "e1ab847b325b8188b1d661ccb3a9d1d2d458b560",
+   "tamano": 22592,
+   "url": "archivos/config/yosbr/config/crash_assistant/config.toml"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/be_by.json",
+   "sha1": "216f68e41873823f337a2aa2cc93f78f87d4cf07",
+   "tamano": 6311,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
+   "sha1": "b24bcfb16d0f681ce3ff15d41725ce04f365753d",
+   "tamano": 6684,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/es_es.json",
+   "sha1": "e4c3045f86db5dba55f9d2ae6245914872f5f71d",
+   "tamano": 6413,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json",
+   "sha1": "e4c3045f86db5dba55f9d2ae6245914872f5f71d",
+   "tamano": 6413,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json",
+   "sha1": "753151008028d844ca0b0b726017fbd80c412b0f",
+   "tamano": 6196,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json",
+   "sha1": "12207a38a14f92b5ba5ee71c36632b14ec4f3fd6",
+   "tamano": 5527,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/he_il.json",
+   "sha1": "50d5ae818150fc3e35ad25bb53cc0a59a0e94b14",
+   "tamano": 7655,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/it_it.json",
+   "sha1": "05d8b6ada7ae4211dd650cfd96ab127ca50945ff",
+   "tamano": 6454,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json",
+   "sha1": "c0ec5bb523376e99f0579e194e7b5a780042dc3f",
+   "tamano": 6994,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
+   "sha1": "63c3b60b4464a13fb1fd6929b8d0a653e23b33e3",
+   "tamano": 6759,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json",
+   "sha1": "9a296724b872ab564f0af7445449601e5e29f901",
+   "tamano": 5943,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json",
+   "sha1": "173bcf4afa8219762ad98722cd6323af152cbe47",
+   "tamano": 9553,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json",
+   "sha1": "b035a70e914c6ad220bf525a5021703981ab7caf",
+   "tamano": 6961,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
+   "sha1": "c605501a12c0c2c007bab2fd2d74fb97eb1f22e1",
+   "tamano": 5548,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json",
+   "sha1": "6822c754da9eb04003f4e713e3f4ce45c400d688",
+   "tamano": 1831,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
+  },
+  {
+   "ruta": "config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json",
+   "sha1": "08ec59ae5121cfc616566a51a765d2ad772deeb2",
+   "tamano": 6987,
+   "url": "archivos/config/yosbr/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
+  },
+  {
+   "ruta": "config/yosbr/config/debugify.json",
+   "sha1": "bba0e23f76c00509cca9b63a633ad4aee98a3cef",
+   "tamano": 216,
+   "url": "archivos/config/yosbr/config/debugify.json"
+  },
+  {
+   "ruta": "config/yosbr/config/dynamic_fps.json",
+   "sha1": "5eefe6f97c9e9c1981702f9f6cf9829559a8a8dc",
+   "tamano": 230,
+   "url": "archivos/config/yosbr/config/dynamic_fps.json"
+  },
+  {
+   "ruta": "config/yosbr/config/entity_texture_features.json",
+   "sha1": "2ca4346aecf7e9c13294a51573df2dfc88995c3a",
+   "tamano": 150,
+   "url": "archivos/config/yosbr/config/entity_texture_features.json"
+  },
+  {
+   "ruta": "config/yosbr/config/fabric_loader_dependencies.json",
+   "sha1": "c2e530099bb24b5a4db7172e209420a0e3b30e39",
+   "tamano": 173,
+   "url": "archivos/config/yosbr/config/fabric_loader_dependencies.json"
+  },
+  {
+   "ruta": "config/yosbr/config/fabrishot.properties",
+   "sha1": "e87106195458b9c25dada790d80e863c2d8363c2",
+   "tamano": 167,
+   "url": "archivos/config/yosbr/config/fabrishot.properties"
+  },
+  {
+   "ruta": "config/yosbr/config/fastquit.toml",
+   "sha1": "e00665ee16327466c894add52e398209d98d67a7",
+   "tamano": 99,
+   "url": "archivos/config/yosbr/config/fastquit.toml"
+  },
+  {
+   "ruta": "config/yosbr/config/iris.properties",
+   "sha1": "443d5e09dd50778bb73e6a2632bf1a0a6353a2aa",
+   "tamano": 73,
+   "url": "archivos/config/yosbr/config/iris.properties"
+  },
+  {
+   "ruta": "config/yosbr/config/isxander-main-menu-credits.json",
+   "sha1": "8d542711a1ad1e4e229dfe50edca3103e41337bd",
+   "tamano": 187,
+   "url": "archivos/config/yosbr/config/isxander-main-menu-credits.json"
+  },
+  {
+   "ruta": "config/yosbr/config/lambdynlights.toml",
+   "sha1": "7b639d6e9bb013db50ed4e074003cacf147f4f69",
+   "tamano": 161,
+   "url": "archivos/config/yosbr/config/lambdynlights.toml"
+  },
+  {
+   "ruta": "config/yosbr/config/midnightlib.json",
+   "sha1": "7f635f0ca44379ba78c7390728700e36e7e0c050",
+   "tamano": 30,
+   "url": "archivos/config/yosbr/config/midnightlib.json"
+  },
+  {
+   "ruta": "config/yosbr/config/modmenu.json",
+   "sha1": "08e79c6783319428446732ff20884209f314ee91",
+   "tamano": 893,
+   "url": "archivos/config/yosbr/config/modmenu.json"
+  },
+  {
+   "ruta": "config/yosbr/config/moreculling.toml",
+   "sha1": "7c983e3e8b1ba2337e0504b38d7a5f103a5f9733",
+   "tamano": 553,
+   "url": "archivos/config/yosbr/config/moreculling.toml"
+  },
+  {
+   "ruta": "config/yosbr/config/NoChatReports/NCR-Client.json",
+   "sha1": "71120f8cdebbd0c953de70cb93439cfa0ed04f59",
+   "tamano": 477,
+   "url": "archivos/config/yosbr/config/NoChatReports/NCR-Client.json"
+  },
+  {
+   "ruta": "config/yosbr/config/NoChatReports/NCR-Common.json",
+   "sha1": "5fe17cdf0f39e1ef3787a6d479ca7c683ccb7cf1",
+   "tamano": 96,
+   "url": "archivos/config/yosbr/config/NoChatReports/NCR-Common.json"
+  },
+  {
+   "ruta": "config/yosbr/config/NoChatReports/NCR-Encryption.json",
+   "sha1": "617ab68a4dcb917f8b805dcd5a932b48a6e4bc39",
+   "tamano": 128,
+   "url": "archivos/config/yosbr/config/NoChatReports/NCR-Encryption.json"
+  },
+  {
+   "ruta": "config/yosbr/config/PaginatedAdvancements.json5",
+   "sha1": "38969898c8090d9f9ba729256fcedc4298f49b6a",
+   "tamano": 284,
+   "url": "archivos/config/yosbr/config/PaginatedAdvancements.json5"
+  },
+  {
+   "ruta": "config/yosbr/config/puzzle.json",
+   "sha1": "c5aceda9bac3906025ea22ce99e7c7a098d93722",
+   "tamano": 217,
+   "url": "archivos/config/yosbr/config/puzzle.json"
+  },
+  {
+   "ruta": "config/yosbr/config/rrls.toml",
+   "sha1": "95bf2c10e5fcf7692cac570126191bdede46adaf",
+   "tamano": 72,
+   "url": "archivos/config/yosbr/config/rrls.toml"
+  },
+  {
+   "ruta": "config/yosbr/config/sodium-options.json",
+   "sha1": "db4377229df8bad8a7176d4639d25a54839d3535",
+   "tamano": 38,
+   "url": "archivos/config/yosbr/config/sodium-options.json"
+  },
+  {
+   "ruta": "config/yosbr/options.txt",
+   "sha1": "11bc89e1317306871e6799853306549edf134c7c",
+   "tamano": 937,
+   "url": "archivos/config/yosbr/options.txt"
+  },
+  {
+   "ruta": "mods/animatica-0.6.1+1.21.jar",
+   "sha1": "fd805fa03e25013b9fe824bf43f7d8a90f565c84",
+   "tamano": 71502,
+   "url": "https://cdn.modrinth.com/data/PRN43VSY/versions/LHBm6fEV/animatica-0.6.1%2B1.21.jar"
+  },
+  {
+   "ruta": "mods/BetterGrassify-1.8.7+fabric.1.21.1.jar",
+   "sha1": "fdb23efa7d9787b2931204989c22012a077323e3",
+   "tamano": 88596,
+   "url": "https://cdn.modrinth.com/data/m5T5xmUy/versions/iCE9pQaj/BetterGrassify-1.8.7%2Bfabric.1.21.1.jar"
+  },
+  {
+   "ruta": "mods/bettermounthud-1.2.4.jar",
+   "sha1": "4df822bd5bd7d2e125eb9c7fdb38bb4b6ee0476e",
+   "tamano": 21013,
+   "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/yyJushgo/bettermounthud-1.2.4.jar"
+  },
+  {
+   "ruta": "mods/botas-0.1.0.jar",
+   "sha1": "8c1c0ec52f519f6042efb519eb28b7db5ba98959",
+   "tamano": 58332,
+   "url": "archivos/mods/botas-0.1.0.jar"
+  },
+  {
+   "ruta": "mods/camara-rpg-0.2.0.jar",
+   "sha1": "272a0a9c94a4a2d12822eb8f1c3a5045fa381dcb",
+   "tamano": 37563,
+   "url": "archivos/mods/camara-rpg-0.2.0.jar"
+  },
+  {
+   "ruta": "mods/capes-1.5.4+1.21-fabric.jar",
+   "sha1": "11655909a800fd70e2e0ca940cddc2bdbcbe2003",
+   "tamano": 77572,
+   "url": "https://cdn.modrinth.com/data/89Wsn8GD/versions/6SzVPVR4/capes-1.5.4%2B1.21-fabric.jar"
+  },
+  {
+   "ruta": "mods/citresewn-1.2.2+1.21.jar",
+   "sha1": "5569769f66eda6d51ca3ae56d58d5a4657f19ef9",
+   "tamano": 396723,
+   "url": "https://cdn.modrinth.com/data/otVJckYQ/versions/JUnP9V1A/citresewn-1.2.2%2B1.21.jar"
+  },
+  {
+   "ruta": "mods/cloth-config-15.0.166-fabric.jar",
+   "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
+   "tamano": 1157952,
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
+  },
+  {
+   "ruta": "mods/continuity-3.0.0+1.21.jar",
+   "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c",
+   "tamano": 1014044,
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar"
+  },
+  {
+   "ruta": "mods/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar",
+   "sha1": "77001af81df5b141198807cfbae7d0903dd4293a",
+   "tamano": 3493082,
+   "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/AYajytbk/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar"
+  },
+  {
+   "ruta": "mods/cwb-5.0.1+1.21.0.fabric.jar",
+   "sha1": "aa0551672571249ffbba012bca89e440c6beb6d9",
+   "tamano": 88303,
+   "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/eZk0ksnn/cwb-5.0.1%2B1.21.0.fabric.jar"
+  },
+  {
+   "ruta": "mods/Debugify-1.21.1+1.1.jar",
+   "sha1": "3388ba4c0f973f0a73a68a42048fe902bb2b14ea",
+   "tamano": 289699,
+   "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
+  },
+  {
+   "ruta": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+   "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c",
+   "tamano": 217532,
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar"
+  },
+  {
+   "ruta": "mods/e4mc-fabric-6.2.3.jar",
+   "sha1": "5420209f8560df548625f1defc24ebb94682f0fd",
+   "tamano": 663705,
+   "url": "https://cdn.modrinth.com/data/qANg5Jrr/versions/8wsUJ306/e4mc-fabric-6.2.3.jar"
+  },
+  {
+   "ruta": "mods/enhancedblockentities-0.10.2+1.21.jar",
+   "sha1": "d81359d77fc7c5437f3e83e519dc2f869300f0cd",
+   "tamano": 201157,
+   "url": "https://cdn.modrinth.com/data/OVuFYfre/versions/HBZAPs3u/enhancedblockentities-0.10.2%2B1.21.jar"
+  },
+  {
+   "ruta": "mods/entity_model_features-3.3.17-1.21-fabric.jar",
+   "sha1": "a4625827b49ab6c8f5058872cb97f69eb7620c83",
+   "tamano": 676268,
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/VE3yM5zj/entity_model_features-3.3.17-1.21-fabric.jar"
+  },
+  {
+   "ruta": "mods/entity_texture_features-7.2.11-1.21-fabric.jar",
+   "sha1": "2b66b6b02b3122118ec72d0023633b6c41f3e24e",
+   "tamano": 830397,
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/O5yHc5yn/entity_texture_features-7.2.11-1.21-fabric.jar"
+  },
+  {
+   "ruta": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528",
+   "tamano": 1536680,
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/Essential_1-5-3_fabric_1-21-1.jar",
+   "sha1": "802cc65e0e4604767d1a9dc90ee8475d7e3f9d01",
+   "tamano": 54156137,
+   "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oGgO8Mlk/Essential_1-5-3_fabric_1-21-1.jar"
+  },
+  {
+   "ruta": "mods/fabric-api-0.116.19+1.21.1.jar",
+   "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+   "tamano": 2453994,
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
+  },
+  {
+   "ruta": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+   "tamano": 8344584,
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+  },
+  {
+   "ruta": "mods/fabrishot-1.14.1.jar",
+   "sha1": "c8afc690bb3508df7db793f37e1fe5407dba2f22",
+   "tamano": 51708,
+   "url": "https://cdn.modrinth.com/data/3qsfQtE9/versions/HfdXLVRy/fabrishot-1.14.1.jar"
+  },
+  {
+   "ruta": "mods/fastquit-3.0.0+1.20.6.jar",
+   "sha1": "9c4bf4fc3292d627fe0eff85a96672a15f27338c",
+   "tamano": 58822,
+   "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/dIGKewCo/fastquit-3.0.0%2B1.20.6.jar"
+  },
+  {
+   "ruta": "mods/ferritecore-7.0.3-fabric.jar",
+   "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+   "tamano": 123450,
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar"
+  },
+  {
+   "ruta": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+   "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
+   "tamano": 669054,
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
+  },
+  {
+   "ruta": "mods/habilidades-0.6.0.jar",
+   "sha1": "fc08109eb044694ed7b84b75106e788cb9032cff",
+   "tamano": 322060,
+   "url": "archivos/mods/habilidades-0.6.0.jar"
+  },
+  {
+   "ruta": "mods/icys-better-horses-emajiku-4.jar",
+   "sha1": "382914bb076a4ef157bef20d46bd30ec18bf35f8",
+   "tamano": 4257030,
+   "url": "archivos/mods/icys-better-horses-emajiku-4.jar"
+  },
+  {
+   "ruta": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+   "sha1": "5067bdff1d5cc6d2dd89986f98bd8bd7ae62fb98",
+   "tamano": 342235,
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
+  },
+  {
+   "ruta": "mods/intro-0.16.0.jar",
+   "sha1": "c9817a0951cbd42c64aa334084d3a43f7b81b853",
+   "tamano": 3626429,
+   "url": "archivos/mods/intro-0.16.0.jar"
+  },
+  {
+   "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+   "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
+   "tamano": 2791343,
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+   "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+   "tamano": 2023379,
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar"
+  },
+  {
+   "ruta": "mods/language-reload-1.7.6+1.21.1.jar",
+   "sha1": "95c1266f43e330d4848dcf2e11a6be98a8990ce5",
+   "tamano": 75091,
+   "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/lLMGPiZe/language-reload-1.7.6%2B1.21.1.jar"
+  },
+  {
+   "ruta": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+   "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
+   "tamano": 797454,
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/main-menu-credits-1.2.0.jar",
+   "sha1": "37ad23f76336eedbd940a1f99c5e49d969fdee67",
+   "tamano": 16640,
+   "url": "https://cdn.modrinth.com/data/qJDfP7WN/versions/eUN0SbET/main-menu-credits-1.2.0.jar"
+  },
+  {
+   "ruta": "mods/mixintrace-1.1.1+1.17.jar",
+   "sha1": "7fbb0130db0e427ee7180d304dfa65c46f0e3b69",
+   "tamano": 36039,
+   "url": "https://cdn.modrinth.com/data/sGmHWmeL/versions/1.1.1%2B1.17/mixintrace-1.1.1%2B1.17.jar"
+  },
+  {
+   "ruta": "mods/modelfix-1.21-1.6-fabric.jar",
+   "sha1": "b8069f2a672abdea1112daa6d716a0e482cf61ea",
+   "tamano": 62761,
+   "url": "https://cdn.modrinth.com/data/QdG47OkI/versions/FUZo6yCk/modelfix-1.21-1.6-fabric.jar"
+  },
+  {
+   "ruta": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872",
+   "tamano": 471258,
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/modmenu-11.0.5.jar",
+   "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+   "tamano": 975846,
+   "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar"
+  },
+  {
+   "ruta": "mods/modonomicon-1.21.1-fabric-1.123.4.jar",
+   "sha1": "7f7b756dc152d235b967ce6cd36eb7405c8793a9",
+   "tamano": 2629403,
+   "url": "https://cdn.modrinth.com/data/692GClaE/versions/bM1rrVPP/modonomicon-1.21.1-fabric-1.123.4.jar"
+  },
+  {
+   "ruta": "mods/morechathistory-1.3.1.jar",
+   "sha1": "b4337ef9dc0a6cdf31d8f3df68a6542f64f3625e",
+   "tamano": 3573,
+   "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/3siYJiWG/morechathistory-1.3.1.jar"
+  },
+  {
+   "ruta": "mods/moreculling-fabric-1.21.1-1.0.11.jar",
+   "sha1": "f962d360322dbc37146bf32391f80bef0d3491f3",
+   "tamano": 333742,
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/zze1l7gB/moreculling-fabric-1.21.1-1.0.11.jar"
+  },
+  {
+   "ruta": "mods/NoChatReports-FABRIC-1.21.1-v2.9.1.jar",
+   "sha1": "789cabd9b1fed079af87f675d1d6c1c95b603e19",
+   "tamano": 309410,
+   "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/D8K0KJXM/NoChatReports-FABRIC-1.21.1-v2.9.1.jar"
+  },
+  {
+   "ruta": "mods/npcs-0.1.1.jar",
+   "sha1": "4de105c9833cd24dee2f5c93941e96efa85bd739",
+   "tamano": 224432,
+   "url": "archivos/mods/npcs-0.1.1.jar"
+  },
+  {
+   "ruta": "mods/nuit-fabric-1.0.0+mc1.21.1.jar",
+   "sha1": "3bdefd716ca27d268a6650090d8ce926eb41fe0d",
+   "tamano": 757023,
+   "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/oGyA6yXI/nuit-fabric-1.0.0%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/nuit-interop-fabric-1.0.0+mc1.21.1.jar",
+   "sha1": "de8ce55dc2ad675ec6739a8fe6527335f56953ea",
+   "tamano": 764999,
+   "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/U39gRi3A/nuit-interop-fabric-1.0.0%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/optigui-2.3.0-beta.9+1.21.jar",
+   "sha1": "9f72bd80779118624138cace74da349b5cf31b6f",
+   "tamano": 614152,
+   "url": "https://cdn.modrinth.com/data/JuksLGBQ/versions/npnKNaoI/optigui-2.3.0-beta.9%2B1.21.jar"
+  },
+  {
+   "ruta": "mods/paginatedadvancements-2.5.1.jar",
+   "sha1": "23a4570fb52d62135d705156079e52ddfe980b94",
+   "tamano": 71859,
+   "url": "https://cdn.modrinth.com/data/pJogNFap/versions/fQnpir9a/paginatedadvancements-2.5.1.jar"
+  },
+  {
+   "ruta": "mods/placeholder-api-2.4.2+1.21.jar",
+   "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+   "tamano": 232325,
+   "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+  },
+  {
+   "ruta": "mods/PlayerAnimationLibFabric-1.1.7+mc.1.21.1.jar",
+   "sha1": "144aa22e37ce4a405b4dba5b7dd2fa865a50cab2",
+   "tamano": 1155709,
+   "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/J4pRCc2n/PlayerAnimationLibFabric-1.1.7%2Bmc.1.21.1.jar"
+  },
+  {
+   "ruta": "mods/polytone-1.21-5.3.10-fabric.jar",
+   "sha1": "15000d00b4c2e6f4121fbe03e93ff91bdeb1c997",
+   "tamano": 1826969,
+   "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/rThPeYQ2/polytone-1.21-5.3.10-fabric.jar"
+  },
+  {
+   "ruta": "mods/puzzle-fabric-2.3.0+1.21.1.jar",
+   "sha1": "6e098581076a312c608f00912e57ed95cb42b51e",
+   "tamano": 144462,
+   "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
+  },
+  {
+   "ruta": "mods/reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
+   "sha1": "a2f0fe5fbede0a89df5b35a40832ffc45b4609e9",
+   "tamano": 265239,
+   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/LY0HYKHO/reeses-sodium-options-fabric-2.2.9%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/rrls-5.0.11+mc1.21.1-fabric.jar",
+   "sha1": "f4603b2a9961297b30738366196e0cf9f19272c9",
+   "tamano": 172635,
+   "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/x1NNEWwk/rrls-5.0.11%2Bmc1.21.1-fabric.jar"
+  },
+  {
+   "ruta": "mods/sodium-extra-fabric-0.9.7+mc1.21.1.jar",
+   "sha1": "9d0cc39450b436230f7902619273111734ec27cb",
+   "tamano": 492969,
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/UsLjElKS/sodium-extra-fabric-0.9.7%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+   "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
+   "tamano": 1578370,
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar"
+  },
+  {
+   "ruta": "mods/tpteinsei-0.4.0.jar",
+   "sha1": "cae86feb742bb3892af2a673a56e244dd9011195",
+   "tamano": 144306,
+   "url": "archivos/mods/tpteinsei-0.4.0.jar"
+  },
+  {
+   "ruta": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+   "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0",
+   "tamano": 1131265,
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar"
+  },
+  {
+   "ruta": "mods/yosbr-0.1.2.jar",
+   "sha1": "f0340e9c0bc95d67f3f3e9c1cd79b61054af11f9",
+   "tamano": 17373,
+   "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar"
+  },
+  {
+   "ruta": "mods/zoomify-2.15.2+1.21.1.jar",
+   "sha1": "9ec9c47e1d3465ea0cbd595b6d9d12227239c9a6",
+   "tamano": 872937,
+   "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar"
+  },
+  {
+   "ruta": "resourcepacks/ChatReportingHelper.zip",
+   "sha1": "43c7753b3551d083c2116f56c15562dc14f56bd0",
+   "tamano": 31641,
+   "url": "https://cdn.modrinth.com/data/tN4E9NfV/versions/mFwAp5xO/ChatReportingHelper.zip"
+  },
+  {
+   "ruta": "resourcepacks/Mod Menu Helper.zip",
+   "sha1": "8d3500ab995cc9154a5486fe1936926d8302b987",
+   "tamano": 64661,
+   "url": "archivos/resourcepacks/Mod%20Menu%20Helper.zip"
+  },
+  {
+   "ruta": "resourcepacks/SodiumTranslations.zip",
+   "sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0",
+   "tamano": 292497,
+   "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/4FTfregF/SodiumTranslations.zip"
+  }
+ ]
+}
