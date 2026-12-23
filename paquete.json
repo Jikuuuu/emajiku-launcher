@@ -1,6 +1,6 @@
 {
- "version": "23/12/2026 03:41",
- "notas": "Escudos hexagonales: al romperse, el vidrio sale para todos lados y se desvanece. Ahora cada ataque le gasta una carga, sin pausa entre golpes.",
+ "version": "23/12/2026 09:40",
+ "notas": "Novedades: intro 0.21.0 y habilidades 0.11.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -413,10 +413,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.10.1.jar",
-   "sha1": "3e86cf57c4c8cde7358f34e59767893ecaa7aed2",
-   "tamano": 486906,
-   "url": "archivos/mods/habilidades-0.10.1.jar"
+   "ruta": "mods/habilidades-0.11.0.jar",
+   "sha1": "ba2e29f7462338ce4be3c1609f06c1d2b3d992b2",
+   "tamano": 512852,
+   "url": "archivos/mods/habilidades-0.11.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-4.jar",
@@ -431,10 +431,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.20.2.jar",
-   "sha1": "d91671e37fcf7affd13f62df858303be59c58609",
-   "tamano": 5652448,
-   "url": "archivos/mods/intro-0.20.2.jar"
+   "ruta": "mods/intro-0.21.0.jar",
+   "sha1": "67f4f4f7ee24ce9d99eb83bd9d451875398c300f",
+   "tamano": 7773785,
+   "url": "archivos/mods/intro-0.21.0.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
