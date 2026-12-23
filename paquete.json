@@ -1,6 +1,6 @@
 {
- "version": "23/12/2026 09:40",
- "notas": "Novedades: intro 0.21.0 y habilidades 0.11.0.",
+ "version": "23/12/2026 11:07",
+ "notas": "Novedades: intro 0.21.1 y dragones 0.1.0 (fuego).",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -341,6 +341,12 @@
    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
   },
   {
+   "ruta": "mods/dragones-0.1.0.jar",
+   "sha1": "2ec4bb98899fa193422e12205fad01c0bff4f4fe",
+   "tamano": 145197,
+   "url": "archivos/mods/dragones-0.1.0.jar"
+  },
+  {
    "ruta": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
    "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c",
    "tamano": 217532,
@@ -431,10 +437,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.21.0.jar",
-   "sha1": "67f4f4f7ee24ce9d99eb83bd9d451875398c300f",
-   "tamano": 7773785,
-   "url": "archivos/mods/intro-0.21.0.jar"
+   "ruta": "mods/intro-0.21.1.jar",
+   "sha1": "9aa8ced7a2a72b4bece220c90da39391f0d0d81d",
+   "tamano": 7586787,
+   "url": "archivos/mods/intro-0.21.1.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
