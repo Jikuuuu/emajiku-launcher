@@ -1,6 +1,6 @@
 {
- "version": "22/12/2026 13:50",
- "notas": "¡Mods actualizados!",
+ "version": "22/12/2026 21:55",
+ "notas": "Botas de sílfide: nueva animación de vuelo y brazos arreglados",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -281,10 +281,10 @@
    "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/yyJushgo/bettermounthud-1.2.4.jar"
   },
   {
-   "ruta": "mods/botas-0.2.1.jar",
-   "sha1": "9497a141b269b8ccc6df6818c7cbbbeb2a708585",
-   "tamano": 58479,
-   "url": "archivos/mods/botas-0.2.1.jar"
+   "ruta": "mods/botas-0.3.0.jar",
+   "sha1": "d9fba473999beb8dee1d16f6de981917695ae3c3",
+   "tamano": 60596,
+   "url": "archivos/mods/botas-0.3.0.jar"
   },
   {
    "ruta": "mods/camara-rpg-0.2.0.jar",
