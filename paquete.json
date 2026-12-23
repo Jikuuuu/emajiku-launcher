@@ -1,6 +1,6 @@
 {
- "version": "22/12/2026 22:15",
- "notas": "Intro actualizada a la 0.20.2.",
+ "version": "23/12/2026 01:00",
+ "notas": "¡Nuevo mod: Rayo 0.7.1!",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -371,12 +371,6 @@
    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar"
   },
   {
-   "ruta": "mods/Essential_1-5-3_fabric_1-21-1.jar",
-   "sha1": "802cc65e0e4604767d1a9dc90ee8475d7e3f9d01",
-   "tamano": 54156137,
-   "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oGgO8Mlk/Essential_1-5-3_fabric_1-21-1.jar"
-  },
-  {
    "ruta": "mods/fabric-api-0.116.19+1.21.1.jar",
    "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
    "tamano": 2453994,
@@ -569,6 +563,12 @@
    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
   },
   {
+   "ruta": "mods/rayo-0.7.1.jar",
+   "sha1": "44ab40238ef3dfdee37d8ba9d78e297b15863910",
+   "tamano": 474353,
+   "url": "archivos/mods/rayo-0.7.1.jar"
+  },
+  {
    "ruta": "mods/reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
    "sha1": "a2f0fe5fbede0a89df5b35a40832ffc45b4609e9",
    "tamano": 265239,
@@ -633,6 +633,12 @@
    "sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0",
    "tamano": 292497,
    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/4FTfregF/SodiumTranslations.zip"
+  },
+  {
+   "ruta": "mods/Essential_1-5-3_fabric_1-21-1.jar",
+   "sha1": "802cc65e0e4604767d1a9dc90ee8475d7e3f9d01",
+   "tamano": 54156137,
+   "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oGgO8Mlk/Essential_1-5-3_fabric_1-21-1.jar"
   }
  ]
 }
