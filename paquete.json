@@ -1,6 +1,6 @@
 {
- "version": "23/12/2026 11:07",
- "notas": "Novedades: intro 0.21.1 y dragones 0.1.0 (fuego).",
+ "version": "23/12/2026 12:02",
+ "notas": "Dragón de fuego 0.2.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -341,10 +341,10 @@
    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
   },
   {
-   "ruta": "mods/dragones-0.1.0.jar",
-   "sha1": "2ec4bb98899fa193422e12205fad01c0bff4f4fe",
-   "tamano": 145197,
-   "url": "archivos/mods/dragones-0.1.0.jar"
+   "ruta": "mods/dragones-0.2.0.jar",
+   "sha1": "e68faaf14c396dd9f84b18ad5399d76261cca66b",
+   "tamano": 184000,
+   "url": "archivos/mods/dragones-0.2.0.jar"
   },
   {
    "ruta": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
