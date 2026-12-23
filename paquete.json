@@ -1,6 +1,6 @@
 {
- "version": "22/12/2026 21:55",
- "notas": "Botas de sílfide: nueva animación de vuelo y brazos arreglados",
+ "version": "22/12/2026 22:15",
+ "notas": "Intro actualizada a la 0.20.2.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -431,10 +431,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.20.1.jar",
-   "sha1": "0747cbbcdd63c526079cb7675713abf019b8934e",
-   "tamano": 5198106,
-   "url": "archivos/mods/intro-0.20.1.jar"
+   "ruta": "mods/intro-0.20.2.jar",
+   "sha1": "d91671e37fcf7affd13f62df858303be59c58609",
+   "tamano": 5652448,
+   "url": "archivos/mods/intro-0.20.2.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
