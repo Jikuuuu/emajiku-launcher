@@ -1,6 +1,6 @@
 {
- "version": "23/12/2026 01:52",
- "notas": "¡Nuevo mob: Custodio Rúnico!",
+ "version": "23/12/2026 03:15",
+ "notas": "Dos escudos hexagonales nuevos: el normal y el reforjado. Cubren de frente y se los podés poner a un compañero.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -413,10 +413,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.9.1.jar",
-   "sha1": "1284de0d35971bb3958ad479e30eeccb4c6fdaea",
-   "tamano": 424748,
-   "url": "archivos/mods/habilidades-0.9.1.jar"
+   "ruta": "mods/habilidades-0.10.0.jar",
+   "sha1": "5dce2269273aa670d2c50ae72b8b4c2f5c3fa377",
+   "tamano": 470316,
+   "url": "archivos/mods/habilidades-0.10.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-4.jar",
