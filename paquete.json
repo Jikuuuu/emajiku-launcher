@@ -1,6 +1,6 @@
 {
- "version": "23/12/2026 01:00",
- "notas": "¡Nuevo mod: Rayo 0.7.1!",
+ "version": "23/12/2026 01:52",
+ "notas": "¡Nuevo mob: Custodio Rúnico!",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -321,6 +321,12 @@
    "sha1": "77001af81df5b141198807cfbae7d0903dd4293a",
    "tamano": 3493082,
    "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/AYajytbk/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar"
+  },
+  {
+   "ruta": "mods/custodio-0.1.0.jar",
+   "sha1": "77a165093821f2751cbec2409c2901a2ca74bd29",
+   "tamano": 84498,
+   "url": "archivos/mods/custodio-0.1.0.jar"
   },
   {
    "ruta": "mods/cwb-5.0.1+1.21.0.fabric.jar",
