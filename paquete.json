@@ -1,6 +1,6 @@
 {
- "version": "24/12/2026 02:26",
- "notas": "Habilidades 0.12.1.",
+ "version": "24/12/2026 16:34",
+ "notas": "Novedades: combate 0.1.1 (nuevo), intro 0.23.1, rayo 0.9.0, dragones 0.10.0, habilidades 0.14.2, npcs 0.2.1, cámara 0.3.0 y caballos 5.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -287,10 +287,10 @@
    "url": "archivos/mods/botas-0.3.0.jar"
   },
   {
-   "ruta": "mods/camara-rpg-0.2.0.jar",
-   "sha1": "272a0a9c94a4a2d12822eb8f1c3a5045fa381dcb",
-   "tamano": 37563,
-   "url": "archivos/mods/camara-rpg-0.2.0.jar"
+   "ruta": "mods/camara-rpg-0.3.0.jar",
+   "sha1": "7cbd2ace13318a289c85becceacc95cf4bba21e2",
+   "tamano": 42702,
+   "url": "archivos/mods/camara-rpg-0.3.0.jar"
   },
   {
    "ruta": "mods/capes-1.5.4+1.21-fabric.jar",
@@ -309,6 +309,12 @@
    "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
    "tamano": 1157952,
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
+  },
+  {
+   "ruta": "mods/combate-0.1.1.jar",
+   "sha1": "84eb1ab97f580cb1567f8cfbf116782a44025fb7",
+   "tamano": 210132,
+   "url": "archivos/mods/combate-0.1.1.jar"
   },
   {
    "ruta": "mods/continuity-3.0.0+1.21.jar",
@@ -341,10 +347,10 @@
    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
   },
   {
-   "ruta": "mods/dragones-0.8.2.jar",
-   "sha1": "4c0804bf9eabce8432a6564056b0dcdd66422450",
-   "tamano": 6795834,
-   "url": "archivos/mods/dragones-0.8.2.jar"
+   "ruta": "mods/dragones-0.10.0.jar",
+   "sha1": "1858074fa3d12184f4d03822469e21ea37a3f5d6",
+   "tamano": 7045004,
+   "url": "archivos/mods/dragones-0.10.0.jar"
   },
   {
    "ruta": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -419,16 +425,16 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.12.1.jar",
-   "sha1": "45758e7992bf44b0314614b134e3155608b05f9a",
-   "tamano": 730123,
-   "url": "archivos/mods/habilidades-0.12.1.jar"
+   "ruta": "mods/habilidades-0.14.2.jar",
+   "sha1": "bb8fbeb873fbadc68155856b65921195dfdfdf79",
+   "tamano": 816709,
+   "url": "archivos/mods/habilidades-0.14.2.jar"
   },
   {
-   "ruta": "mods/icys-better-horses-emajiku-4.jar",
-   "sha1": "382914bb076a4ef157bef20d46bd30ec18bf35f8",
-   "tamano": 4257030,
-   "url": "archivos/mods/icys-better-horses-emajiku-4.jar"
+   "ruta": "mods/icys-better-horses-emajiku-5.jar",
+   "sha1": "c52d2109637942a8f8f53f67f13e10898a5f55a0",
+   "tamano": 3951991,
+   "url": "archivos/mods/icys-better-horses-emajiku-5.jar"
   },
   {
    "ruta": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
@@ -437,10 +443,10 @@
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/intro-0.21.1.jar",
-   "sha1": "9aa8ced7a2a72b4bece220c90da39391f0d0d81d",
-   "tamano": 7586787,
-   "url": "archivos/mods/intro-0.21.1.jar"
+   "ruta": "mods/intro-0.23.1.jar",
+   "sha1": "899a9de1fe731abc63d7f044ed148e2b58f3663e",
+   "tamano": 8099926,
+   "url": "archivos/mods/intro-0.23.1.jar"
   },
   {
    "ruta": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
@@ -521,10 +527,10 @@
    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/D8K0KJXM/NoChatReports-FABRIC-1.21.1-v2.9.1.jar"
   },
   {
-   "ruta": "mods/npcs-0.1.2.jar",
-   "sha1": "79bacf114f3deb8748251de6f1e3391165a2d9b6",
-   "tamano": 246330,
-   "url": "archivos/mods/npcs-0.1.2.jar"
+   "ruta": "mods/npcs-0.2.1.jar",
+   "sha1": "abf2b630b8001bbec809bc0c9c0336027726ec46",
+   "tamano": 261294,
+   "url": "archivos/mods/npcs-0.2.1.jar"
   },
   {
    "ruta": "mods/nuit-fabric-1.0.0+mc1.21.1.jar",
@@ -575,10 +581,10 @@
    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/rayo-0.8.1.jar",
-   "sha1": "4c029f6f59c273e98b86224e8d713782f32f36e7",
-   "tamano": 571831,
-   "url": "archivos/mods/rayo-0.8.1.jar"
+   "ruta": "mods/rayo-0.9.0.jar",
+   "sha1": "f7aa4d2dc280c044d833f5ad05d86c497b21f500",
+   "tamano": 600942,
+   "url": "archivos/mods/rayo-0.9.0.jar"
   },
   {
    "ruta": "mods/reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
