@@ -1,6 +1,6 @@
 {
- "version": "24/12/2026 00:16",
- "notas": "Novedades: dragón de hielo 0.8.2 y rayo 0.8.0.",
+ "version": "24/12/2026 02:04",
+ "notas": "Novedades: habilidades 0.12.0 y rayo 0.8.1.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -419,10 +419,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.11.0.jar",
-   "sha1": "ba2e29f7462338ce4be3c1609f06c1d2b3d992b2",
-   "tamano": 512852,
-   "url": "archivos/mods/habilidades-0.11.0.jar"
+   "ruta": "mods/habilidades-0.12.0.jar",
+   "sha1": "2f0a02a4fd761f45b02867de1681091d1992ac48",
+   "tamano": 727853,
+   "url": "archivos/mods/habilidades-0.12.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-4.jar",
@@ -575,10 +575,10 @@
    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/rayo-0.8.0.jar",
-   "sha1": "76208469483ef91b663189ac7bf8aa131f8bc633",
-   "tamano": 572233,
-   "url": "archivos/mods/rayo-0.8.0.jar"
+   "ruta": "mods/rayo-0.8.1.jar",
+   "sha1": "4c029f6f59c273e98b86224e8d713782f32f36e7",
+   "tamano": 571831,
+   "url": "archivos/mods/rayo-0.8.1.jar"
   },
   {
    "ruta": "mods/reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
