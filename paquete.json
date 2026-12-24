@@ -1,6 +1,6 @@
 {
- "version": "23/12/2026 12:02",
- "notas": "Dragón de fuego 0.2.0.",
+ "version": "24/12/2026 00:16",
+ "notas": "Novedades: dragón de hielo 0.8.2 y rayo 0.8.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -341,10 +341,10 @@
    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
   },
   {
-   "ruta": "mods/dragones-0.2.0.jar",
-   "sha1": "e68faaf14c396dd9f84b18ad5399d76261cca66b",
-   "tamano": 184000,
-   "url": "archivos/mods/dragones-0.2.0.jar"
+   "ruta": "mods/dragones-0.8.2.jar",
+   "sha1": "4c0804bf9eabce8432a6564056b0dcdd66422450",
+   "tamano": 6795834,
+   "url": "archivos/mods/dragones-0.8.2.jar"
   },
   {
    "ruta": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -575,10 +575,10 @@
    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/rayo-0.7.1.jar",
-   "sha1": "44ab40238ef3dfdee37d8ba9d78e297b15863910",
-   "tamano": 474353,
-   "url": "archivos/mods/rayo-0.7.1.jar"
+   "ruta": "mods/rayo-0.8.0.jar",
+   "sha1": "76208469483ef91b663189ac7bf8aa131f8bc633",
+   "tamano": 572233,
+   "url": "archivos/mods/rayo-0.8.0.jar"
   },
   {
    "ruta": "mods/reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
