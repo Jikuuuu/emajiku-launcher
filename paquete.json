@@ -1,6 +1,6 @@
 {
- "version": "24/12/2026 16:34",
- "notas": "Novedades: combate 0.1.1 (nuevo), intro 0.23.1, rayo 0.9.0, dragones 0.10.0, habilidades 0.14.2, npcs 0.2.1, cámara 0.3.0 y caballos 5.",
+ "version": "24/12/2026 20:03",
+ "notas": "Essential quitado: no funciona con cuentas no premium.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -651,12 +651,6 @@
    "sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0",
    "tamano": 292497,
    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/4FTfregF/SodiumTranslations.zip"
-  },
-  {
-   "ruta": "mods/Essential_1-5-3_fabric_1-21-1.jar",
-   "sha1": "802cc65e0e4604767d1a9dc90ee8475d7e3f9d01",
-   "tamano": 54156137,
-   "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oGgO8Mlk/Essential_1-5-3_fabric_1-21-1.jar"
   }
  ]
 }
