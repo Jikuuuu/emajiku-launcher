@@ -1,6 +1,6 @@
 {
- "version": "24/12/2026 02:04",
- "notas": "Novedades: habilidades 0.12.0 y rayo 0.8.1.",
+ "version": "24/12/2026 02:26",
+ "notas": "Habilidades 0.12.1.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -419,10 +419,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.12.0.jar",
-   "sha1": "2f0a02a4fd761f45b02867de1681091d1992ac48",
-   "tamano": 727853,
-   "url": "archivos/mods/habilidades-0.12.0.jar"
+   "ruta": "mods/habilidades-0.12.1.jar",
+   "sha1": "45758e7992bf44b0314614b134e3155608b05f9a",
+   "tamano": 730123,
+   "url": "archivos/mods/habilidades-0.12.1.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-4.jar",
