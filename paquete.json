@@ -1,6 +1,6 @@
 {
- "version": "25/12/2026 05:24",
- "notas": "Habilidades 0.17.0.",
+ "version": "25/12/2026 07:26",
+ "notas": "Habilidades 0.18.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -425,10 +425,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.17.0.jar",
-   "sha1": "4f0fe90bc03a9a178e13d7f14fe2268fb2e9a9b5",
-   "tamano": 870402,
-   "url": "archivos/mods/habilidades-0.17.0.jar"
+   "ruta": "mods/habilidades-0.18.0.jar",
+   "sha1": "bad2df96ce0f9e45e2d4e7e0299d68c17f3d7669",
+   "tamano": 891370,
+   "url": "archivos/mods/habilidades-0.18.0.jar"
   },
   {
    "ruta": "mods/hadas-0.3.0.jar",
