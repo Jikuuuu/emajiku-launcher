@@ -1,6 +1,6 @@
 {
- "version": "25/12/2026 04:06",
- "notas": "Novedades: combate 0.3.0, habilidades 0.16.0 y hadas 0.3.0.",
+ "version": "25/12/2026 05:24",
+ "notas": "Habilidades 0.17.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -425,10 +425,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.16.0.jar",
-   "sha1": "0e19cd1938bdb288a97ad6f880aa85b034d4c448",
-   "tamano": 847465,
-   "url": "archivos/mods/habilidades-0.16.0.jar"
+   "ruta": "mods/habilidades-0.17.0.jar",
+   "sha1": "4f0fe90bc03a9a178e13d7f14fe2268fb2e9a9b5",
+   "tamano": 870402,
+   "url": "archivos/mods/habilidades-0.17.0.jar"
   },
   {
    "ruta": "mods/hadas-0.3.0.jar",
