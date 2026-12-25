@@ -1,6 +1,6 @@
 {
- "version": "25/12/2026 02:19",
- "notas": "Novedades: combate 0.2.0, custodio 0.2.0, dragones 0.11.0, habilidades 0.15.1, hadas 0.2.0 (nuevo), rayo 0.11.0.",
+ "version": "25/12/2026 04:06",
+ "notas": "Novedades: combate 0.3.0, habilidades 0.16.0 y hadas 0.3.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -311,10 +311,10 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
   },
   {
-   "ruta": "mods/combate-0.2.0.jar",
-   "sha1": "dd82e122b260edcc15068955ae6d3d230388b93a",
-   "tamano": 216596,
-   "url": "archivos/mods/combate-0.2.0.jar"
+   "ruta": "mods/combate-0.3.0.jar",
+   "sha1": "b43ddec7ef032182a96ba28d342f03801da0b7c4",
+   "tamano": 235432,
+   "url": "archivos/mods/combate-0.3.0.jar"
   },
   {
    "ruta": "mods/continuity-3.0.0+1.21.jar",
@@ -425,16 +425,16 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.15.1.jar",
-   "sha1": "52aae7371570e6cea50a3e98d8c02eb9c7a90ae4",
-   "tamano": 822225,
-   "url": "archivos/mods/habilidades-0.15.1.jar"
+   "ruta": "mods/habilidades-0.16.0.jar",
+   "sha1": "0e19cd1938bdb288a97ad6f880aa85b034d4c448",
+   "tamano": 847465,
+   "url": "archivos/mods/habilidades-0.16.0.jar"
   },
   {
-   "ruta": "mods/hadas-0.2.0.jar",
-   "sha1": "f627f52aad1169c5b67c1ad1dc92a5ec58f56e44",
-   "tamano": 543009,
-   "url": "archivos/mods/hadas-0.2.0.jar"
+   "ruta": "mods/hadas-0.3.0.jar",
+   "sha1": "de8fabd84041c0b28f5169baf95fe9a371b1bdf0",
+   "tamano": 577684,
+   "url": "archivos/mods/hadas-0.3.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-5.jar",
