@@ -1,6 +1,6 @@
 {
- "version": "24/12/2026 20:03",
- "notas": "Essential quitado: no funciona con cuentas no premium.",
+ "version": "25/12/2026 02:19",
+ "notas": "Novedades: combate 0.2.0, custodio 0.2.0, dragones 0.11.0, habilidades 0.15.1, hadas 0.2.0 (nuevo), rayo 0.11.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -311,10 +311,10 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
   },
   {
-   "ruta": "mods/combate-0.1.1.jar",
-   "sha1": "84eb1ab97f580cb1567f8cfbf116782a44025fb7",
-   "tamano": 210132,
-   "url": "archivos/mods/combate-0.1.1.jar"
+   "ruta": "mods/combate-0.2.0.jar",
+   "sha1": "dd82e122b260edcc15068955ae6d3d230388b93a",
+   "tamano": 216596,
+   "url": "archivos/mods/combate-0.2.0.jar"
   },
   {
    "ruta": "mods/continuity-3.0.0+1.21.jar",
@@ -329,10 +329,10 @@
    "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/AYajytbk/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar"
   },
   {
-   "ruta": "mods/custodio-0.1.0.jar",
-   "sha1": "77a165093821f2751cbec2409c2901a2ca74bd29",
-   "tamano": 84498,
-   "url": "archivos/mods/custodio-0.1.0.jar"
+   "ruta": "mods/custodio-0.2.0.jar",
+   "sha1": "27192591886ced280652a6e8ecef64f53669ad9f",
+   "tamano": 88190,
+   "url": "archivos/mods/custodio-0.2.0.jar"
   },
   {
    "ruta": "mods/cwb-5.0.1+1.21.0.fabric.jar",
@@ -347,10 +347,10 @@
    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
   },
   {
-   "ruta": "mods/dragones-0.10.0.jar",
-   "sha1": "1858074fa3d12184f4d03822469e21ea37a3f5d6",
-   "tamano": 7045004,
-   "url": "archivos/mods/dragones-0.10.0.jar"
+   "ruta": "mods/dragones-0.11.0.jar",
+   "sha1": "f5553d2d712b2d4b3b393bc47442e207b386a5dd",
+   "tamano": 7485871,
+   "url": "archivos/mods/dragones-0.11.0.jar"
   },
   {
    "ruta": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -425,10 +425,16 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.14.2.jar",
-   "sha1": "bb8fbeb873fbadc68155856b65921195dfdfdf79",
-   "tamano": 816709,
-   "url": "archivos/mods/habilidades-0.14.2.jar"
+   "ruta": "mods/habilidades-0.15.1.jar",
+   "sha1": "52aae7371570e6cea50a3e98d8c02eb9c7a90ae4",
+   "tamano": 822225,
+   "url": "archivos/mods/habilidades-0.15.1.jar"
+  },
+  {
+   "ruta": "mods/hadas-0.2.0.jar",
+   "sha1": "f627f52aad1169c5b67c1ad1dc92a5ec58f56e44",
+   "tamano": 543009,
+   "url": "archivos/mods/hadas-0.2.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-5.jar",
@@ -581,10 +587,10 @@
    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
   },
   {
-   "ruta": "mods/rayo-0.9.0.jar",
-   "sha1": "f7aa4d2dc280c044d833f5ad05d86c497b21f500",
-   "tamano": 600942,
-   "url": "archivos/mods/rayo-0.9.0.jar"
+   "ruta": "mods/rayo-0.11.0.jar",
+   "sha1": "04316b1ab69d04284d0f990a9f1cef4ab5530952",
+   "tamano": 675462,
+   "url": "archivos/mods/rayo-0.11.0.jar"
   },
   {
    "ruta": "mods/reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
