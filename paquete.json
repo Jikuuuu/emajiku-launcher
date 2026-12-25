@@ -1,6 +1,6 @@
 {
- "version": "25/12/2026 11:00",
- "notas": "Habilidades 0.20.0: línea de fuego.",
+ "version": "25/12/2026 12:12",
+ "notas": "Habilidades 0.21.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -425,10 +425,10 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.20.0.jar",
-   "sha1": "9a5d80670935dc596b5c03c1c2a84824a57c747b",
-   "tamano": 1116221,
-   "url": "archivos/mods/habilidades-0.20.0.jar"
+   "ruta": "mods/habilidades-0.21.0.jar",
+   "sha1": "5e614aa6f8f37c0da2c170a045245aa47caa4e1b",
+   "tamano": 1159440,
+   "url": "archivos/mods/habilidades-0.21.0.jar"
   },
   {
    "ruta": "mods/hadas-0.3.0.jar",
