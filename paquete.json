@@ -1,6 +1,6 @@
 {
- "version": "25/12/2026 13:00",
- "notas": "Habilidades 0.22.0.",
+ "version": "29/12/2026 08:14",
+ "notas": "Novedades: báculo lunar 0.3.1 y barras de vida 0.1.0 (nuevos), combate 0.4.0, habilidades 0.23.0, hadas 0.8.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -269,6 +269,18 @@
    "url": "https://cdn.modrinth.com/data/PRN43VSY/versions/LHBm6fEV/animatica-0.6.1%2B1.21.jar"
   },
   {
+   "ruta": "mods/baculo-0.3.1.jar",
+   "sha1": "d3abab9a158072a777d0067f3e46c0800bcfd303",
+   "tamano": 687186,
+   "url": "archivos/mods/baculo-0.3.1.jar"
+  },
+  {
+   "ruta": "mods/barras-0.1.0.jar",
+   "sha1": "95dbc12dbb4a6b3d5e02ec0684714aa632749d0f",
+   "tamano": 34075,
+   "url": "archivos/mods/barras-0.1.0.jar"
+  },
+  {
    "ruta": "mods/BetterGrassify-1.8.7+fabric.1.21.1.jar",
    "sha1": "fdb23efa7d9787b2931204989c22012a077323e3",
    "tamano": 88596,
@@ -311,10 +323,10 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
   },
   {
-   "ruta": "mods/combate-0.3.0.jar",
-   "sha1": "b43ddec7ef032182a96ba28d342f03801da0b7c4",
-   "tamano": 235432,
-   "url": "archivos/mods/combate-0.3.0.jar"
+   "ruta": "mods/combate-0.4.0.jar",
+   "sha1": "72b69fcab551389ea0bcecd43496a849797441a3",
+   "tamano": 290249,
+   "url": "archivos/mods/combate-0.4.0.jar"
   },
   {
    "ruta": "mods/continuity-3.0.0+1.21.jar",
@@ -425,16 +437,16 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.22.0.jar",
-   "sha1": "eb5c83751e1725a66980cffff7e4ae97cac98da7",
-   "tamano": 1224307,
-   "url": "archivos/mods/habilidades-0.22.0.jar"
+   "ruta": "mods/habilidades-0.23.0.jar",
+   "sha1": "4d86d96c6a726751ecac9c55ecc8524df214a7bd",
+   "tamano": 1651229,
+   "url": "archivos/mods/habilidades-0.23.0.jar"
   },
   {
-   "ruta": "mods/hadas-0.3.0.jar",
-   "sha1": "de8fabd84041c0b28f5169baf95fe9a371b1bdf0",
-   "tamano": 577684,
-   "url": "archivos/mods/hadas-0.3.0.jar"
+   "ruta": "mods/hadas-0.8.0.jar",
+   "sha1": "6117cd46aeb21b2e615982bfc7eed258abf1aedd",
+   "tamano": 2478780,
+   "url": "archivos/mods/hadas-0.8.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-5.jar",
