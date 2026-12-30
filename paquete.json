@@ -1,6 +1,6 @@
 {
- "version": "30/12/2026 05:09",
- "notas": "Novedades: mapa del continente 0.1.2, horizonte 0.2.0 (lejanía), huevos 0.1.0 (pestaña de mobs), combate 0.6.0, habilidades 0.24.2.",
+ "version": "30/12/2026 05:11",
+ "notas": "Shaders: OcasoLite 0.1.2 y Complementary Unbound. Packs de texturas al día.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -687,6 +687,18 @@
    "sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0",
    "tamano": 292497,
    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/4FTfregF/SodiumTranslations.zip"
+  },
+  {
+   "ruta": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+   "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
+   "tamano": 567670,
+   "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
+  },
+  {
+   "ruta": "shaderpacks/OcasoLite-0.1.2.zip",
+   "sha1": "0c0d022716bdb1de3cd08d7f327c63169b7ba847",
+   "tamano": 53696,
+   "url": "archivos/shaderpacks/OcasoLite-0.1.2.zip"
   }
  ]
 }
