@@ -1,6 +1,6 @@
 {
- "version": "29/12/2026 08:14",
- "notas": "Novedades: báculo lunar 0.3.1 y barras de vida 0.1.0 (nuevos), combate 0.4.0, habilidades 0.23.0, hadas 0.8.0.",
+ "version": "30/12/2026 05:09",
+ "notas": "Novedades: mapa del continente 0.1.2, horizonte 0.2.0 (lejanía), huevos 0.1.0 (pestaña de mobs), combate 0.6.0, habilidades 0.24.2.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -323,10 +323,16 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
   },
   {
-   "ruta": "mods/combate-0.4.0.jar",
-   "sha1": "72b69fcab551389ea0bcecd43496a849797441a3",
-   "tamano": 290249,
-   "url": "archivos/mods/combate-0.4.0.jar"
+   "ruta": "mods/combate-0.6.0.jar",
+   "sha1": "070b0383a7461dcb94104cc301ee779ba6e85521",
+   "tamano": 318733,
+   "url": "archivos/mods/combate-0.6.0.jar"
+  },
+  {
+   "ruta": "mods/continente-0.1.2.jar",
+   "sha1": "d3a3bdeb4992815424988f6fc5bd7c053521c95f",
+   "tamano": 3995683,
+   "url": "archivos/mods/continente-0.1.2.jar"
   },
   {
    "ruta": "mods/continuity-3.0.0+1.21.jar",
@@ -437,16 +443,28 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
   },
   {
-   "ruta": "mods/habilidades-0.23.0.jar",
-   "sha1": "4d86d96c6a726751ecac9c55ecc8524df214a7bd",
-   "tamano": 1651229,
-   "url": "archivos/mods/habilidades-0.23.0.jar"
+   "ruta": "mods/habilidades-0.24.2.jar",
+   "sha1": "1f2b729f5e8d59ec6a0c9c40d35247c553454837",
+   "tamano": 1716435,
+   "url": "archivos/mods/habilidades-0.24.2.jar"
   },
   {
    "ruta": "mods/hadas-0.8.0.jar",
    "sha1": "6117cd46aeb21b2e615982bfc7eed258abf1aedd",
    "tamano": 2478780,
    "url": "archivos/mods/hadas-0.8.0.jar"
+  },
+  {
+   "ruta": "mods/horizonte-0.2.0.jar",
+   "sha1": "8acae30e190d7a550cfd21e62fa3df468184685c",
+   "tamano": 8872446,
+   "url": "archivos/mods/horizonte-0.2.0.jar"
+  },
+  {
+   "ruta": "mods/huevos-0.1.0.jar",
+   "sha1": "c277abb2e1a63e0d0037aac88b9932ea4d9e4bf2",
+   "tamano": 7479,
+   "url": "archivos/mods/huevos-0.1.0.jar"
   },
   {
    "ruta": "mods/icys-better-horses-emajiku-5.jar",
