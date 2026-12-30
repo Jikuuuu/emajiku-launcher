@@ -1,6 +1,6 @@
 {
- "version": "30/12/2026 10:38",
- "notas": "Novedades: combate 0.8.0, continente 0.4.0, horizonte 0.5.0 y shader OcasoLite 0.3.0 (cambios de tu amigo).",
+ "version": "30/12/2026 12:52",
+ "notas": "Combate 0.12.0 y shader OcasoLite 0.4.0.",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -323,10 +323,10 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
   },
   {
-   "ruta": "mods/combate-0.8.0.jar",
-   "sha1": "00aeb0307f43d387cde4a5ce84b8917d3b514c93",
-   "tamano": 378816,
-   "url": "archivos/mods/combate-0.8.0.jar"
+   "ruta": "mods/combate-0.12.0.jar",
+   "sha1": "c0e0cdbe2f0c235aa667e51fe8c3cd6a925185ba",
+   "tamano": 481295,
+   "url": "archivos/mods/combate-0.12.0.jar"
   },
   {
    "ruta": "mods/continente-0.4.0.jar",
@@ -695,10 +695,10 @@
    "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
   },
   {
-   "ruta": "shaderpacks/OcasoLite-0.3.0.zip",
-   "sha1": "f72b3619b4fbb97b35e8a412961ad7f2e1452f46",
-   "tamano": 2850135,
-   "url": "archivos/shaderpacks/OcasoLite-0.3.0.zip"
+   "ruta": "shaderpacks/OcasoLite-0.4.0.zip",
+   "sha1": "b57f95c150974e6edbc9006e133aa2c75773e8f2",
+   "tamano": 2850845,
+   "url": "archivos/shaderpacks/OcasoLite-0.4.0.zip"
   }
  ]
 }
