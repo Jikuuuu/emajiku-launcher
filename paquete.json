@@ -1,6 +1,6 @@
 {
- "version": "30/12/2026 05:11",
- "notas": "Shaders: OcasoLite 0.1.2 y Complementary Unbound. Packs de texturas al día.",
+ "version": "30/12/2026 10:38",
+ "notas": "Novedades: combate 0.8.0, continente 0.4.0, horizonte 0.5.0 y shader OcasoLite 0.3.0 (cambios de tu amigo).",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "launcher": {
@@ -323,16 +323,16 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
   },
   {
-   "ruta": "mods/combate-0.6.0.jar",
-   "sha1": "070b0383a7461dcb94104cc301ee779ba6e85521",
-   "tamano": 318733,
-   "url": "archivos/mods/combate-0.6.0.jar"
+   "ruta": "mods/combate-0.8.0.jar",
+   "sha1": "00aeb0307f43d387cde4a5ce84b8917d3b514c93",
+   "tamano": 378816,
+   "url": "archivos/mods/combate-0.8.0.jar"
   },
   {
-   "ruta": "mods/continente-0.1.2.jar",
-   "sha1": "d3a3bdeb4992815424988f6fc5bd7c053521c95f",
-   "tamano": 3995683,
-   "url": "archivos/mods/continente-0.1.2.jar"
+   "ruta": "mods/continente-0.4.0.jar",
+   "sha1": "cbf0af8d09b4f24e13442098d7f9db6d142ee9c6",
+   "tamano": 4044522,
+   "url": "archivos/mods/continente-0.4.0.jar"
   },
   {
    "ruta": "mods/continuity-3.0.0+1.21.jar",
@@ -455,10 +455,10 @@
    "url": "archivos/mods/hadas-0.8.0.jar"
   },
   {
-   "ruta": "mods/horizonte-0.2.0.jar",
-   "sha1": "8acae30e190d7a550cfd21e62fa3df468184685c",
-   "tamano": 8872446,
-   "url": "archivos/mods/horizonte-0.2.0.jar"
+   "ruta": "mods/horizonte-0.5.0.jar",
+   "sha1": "5ad27549c763581d8d8d74e660c9a25bc9309ee2",
+   "tamano": 19444010,
+   "url": "archivos/mods/horizonte-0.5.0.jar"
   },
   {
    "ruta": "mods/huevos-0.1.0.jar",
@@ -695,10 +695,10 @@
    "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
   },
   {
-   "ruta": "shaderpacks/OcasoLite-0.1.2.zip",
-   "sha1": "0c0d022716bdb1de3cd08d7f327c63169b7ba847",
-   "tamano": 53696,
-   "url": "archivos/shaderpacks/OcasoLite-0.1.2.zip"
+   "ruta": "shaderpacks/OcasoLite-0.3.0.zip",
+   "sha1": "f72b3619b4fbb97b35e8a412961ad7f2e1452f46",
+   "tamano": 2850135,
+   "url": "archivos/shaderpacks/OcasoLite-0.3.0.zip"
   }
  ]
 }
